@@ -1,5 +1,3 @@
-# BeagleBone Prerequisites
-
 There are no prerequisites for using onoff on the BeagleBone or BeagleBone
 Black, when Debian is being used.
 
