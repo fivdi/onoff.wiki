@@ -12,7 +12,7 @@ Lets say that the pullup and pulldown resistors for GPIO #7, #8, and #9 need
 to be configured as shown in the following table:
 
 GPIO # | Header Pin # | Pull Type
-:---: | :---: | ---:
+:---: | :---: | :---:
 7 | 26 | pulldown
 8 | 24 | pulldown
 9 | 21 | pullup
