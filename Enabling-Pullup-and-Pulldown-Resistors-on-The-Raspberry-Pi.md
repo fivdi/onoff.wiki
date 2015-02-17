@@ -17,8 +17,8 @@ GPIO # | Header Pin # | Pull Type
 8 | 24 | pulldown
 9 | 21 | pullup
 
-The device tree source file `mygpio.dts` for the device tree overlay to
-acheive this is as follows:
+The device tree source file `mygpio-overlay.dts` for the device tree overlay
+to acheive this is as follows:
 
 ```
 /dts-v1/;
@@ -47,18 +47,18 @@ The device tree compiler compiles the source into a binary form with the
 following command:
 
 ```
-dtc -@ -I dts -O dtb -o mygpio.dtb mygpio.dts
+dtc -@ -I dts -O dtb -o mygpio-overlay.dtb mygpio-overlay.dts
 ```
 
 For information about installing the device tree compiler see
 [here](http://www.raspberrypi.org/documentation/configuration/device-tree.md)
 
-The device tree blob `mygpio.dtb` produced by the compiler is the binary and
-should be copied to directory `/boot/overlays`.
+The device tree blob `mygpio-overlay.dtb` produced by the compiler is the
+binary and should be copied to directory `/boot/overlays`.
 
 The last piece of the puzzle is adding the following line at the end of
 `/boot/config.txt` so that the overlay gets loaded at boot time:
 
 ```
-device_tree_overlay=overlays/mygpio.dtb
+device_tree_overlay=overlays/mygpio-overlay.dtb
 ```
