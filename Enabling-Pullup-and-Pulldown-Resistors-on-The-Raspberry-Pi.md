@@ -43,15 +43,18 @@ to acheive this is as follows:
 };
 ```
 
-The device tree compiler compiles the source into a binary form with the
-following command:
+The device tree compiler compiles the source into a binary form. The compiler
+itself is installed with the following command:
+
+```
+sudo apt-get install device-tree-compiler
+```
+
+And the overlay is compiled with the following command:
 
 ```
 dtc -@ -I dts -O dtb -o mygpio-overlay.dtb mygpio-overlay.dts
 ```
-
-For information about installing the device tree compiler see
-[here](http://www.raspberrypi.org/documentation/configuration/device-tree.md)
 
 The device tree blob `mygpio-overlay.dtb` produced by the compiler is the
 binary and should be copied to directory `/boot/overlays`.
@@ -62,3 +65,6 @@ The last piece of the puzzle is adding the following line at the end of
 ```
 device_tree_overlay=overlays/mygpio-overlay.dtb
 ```
+
+For additional information about the device tree see
+[Device Trees, Overlays and Parameters](http://www.raspberrypi.org/documentation/configuration/device-tree.md)
