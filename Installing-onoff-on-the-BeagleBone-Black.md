@@ -99,7 +99,7 @@ npm ERR! code ELIFECYCLE
 npm ERR! not ok code 0
 root@beaglebone:~/onoff# 
 ```
-The `no such option: --no-parallel` error is a known issue with node-gyp and van be resovled by editing `/usr/lib/node_modules/npm/node_modules/node-gyp/lib/configure.js` and removing [this](https://github.com/nodejs/node-gyp/blob/v1.0.1/lib/configure.js#L316) line:
+The `no such option: --no-parallel` error is a known issue with node-gyp and can be resovled by editing `/usr/lib/node_modules/npm/node_modules/node-gyp/lib/configure.js` and removing [this](https://github.com/nodejs/node-gyp/blob/v1.0.1/lib/configure.js#L316) line:
 ```
  argv.push('--no-parallel')
 ```
