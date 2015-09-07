@@ -1,4 +1,4 @@
-There are issues with the Node.js v0.10.29 binaries that come preinstalled with the [Recommended Debian 2015-03-01 image](http://beagleboard.org/latest-images) for the BeagleBone Black. It's not possible to install onoff and other Node.js addons that depend on nan v2.0.0 or higher. `npm install onoff` will result in the following output:
+There are issues with the Node.js v0.10.29 binaries that come preinstalled with the [Recommended Debian 2015-03-01 image](http://beagleboard.org/latest-images) for the BeagleBone Black. It's not possible to install onoff and other Node.js addons that directly or indirectly depend on nan v2.0.0 or higher. `npm install onoff` will result in the following output:
 ```
 root@beaglebone:~/onoff# npm install onoff
 /
