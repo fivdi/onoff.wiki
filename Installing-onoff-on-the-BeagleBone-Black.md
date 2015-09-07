@@ -1,4 +1,4 @@
-Due to issues with the Node.js/V8 binaries that come preinstalled with the [Recommended Debian 2015-03-01 image](http://beagleboard.org/latest-images) for the BeagleBone Black, it's not possible to install onoff. `npm install onoff` will result in the following output:
+There are issues with the Node.js v0.10.29 binaries that come preinstalled with the [Recommended Debian 2015-03-01 image](http://beagleboard.org/latest-images) for the BeagleBone Black. It's not possible to install onoff and other Node.js addons that depend on nan v2.0.0 or higher. `npm install onoff` will result in the following output:
 ```
 root@beaglebone:~/onoff# npm install onoff
 /
@@ -51,7 +51,16 @@ npm ERR!     /root/onoff/npm-debug.log
 npm ERR! not ok code 0
 root@beaglebone:~/onoff# 
 ```
-This issue can be resolved by using the Node.js binaries provided by [NodeSource](https://github.com/nodesource/distributions). For example, the latest version of Node.js v0.10, which is currently v0.10.40, can be installed with:
+Two solutions to this problem are described here.
+###Solution 1
+Execute the following command as root to install the newest versions of all installed packages:
+```
+apt-get update
+apt-get upgrade
+```
+Among other things, this will install Node.js v.0.10.38 with the required fixes and onoff can be successfully installed.
+###Solution 2
+The issue can be also be resolved by using the Node.js binaries provided by [NodeSource](https://github.com/nodesource/distributions). For example, the latest version of Node.js v0.10, which is currently v0.10.40, can be installed with:
 ```
 # Using Debian, as root
 curl -sL https://deb.nodesource.com/setup_0.10 | bash -
