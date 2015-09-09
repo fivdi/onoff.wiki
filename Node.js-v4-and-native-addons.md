@@ -1,0 +1,47 @@
+Node.js addons like epoll (which onoff depends on) and i2c-bus are compiled when they are installed. To compile addons for io.js v3 or Node.js v4, gcc/g++ 4.8 or higher is required. The current default Linux images like Raspbian 2015-05-05 for the Raspberry Pi or Debian 2015-03-01 for the BeageBone Black ship with gcc/g++ 4.6. Before installing addons for io.js v3 or Node.js v4 it is necessary to install gcc/g++ 4.8.
+
+###Installing gcc/g++ 4.8 on Raspbian Wheezy for the Raspberry Pi
+First, check to see which versions of gcc/g++ are installed:
+```
+pi@raspberrypi ~ $ gcc --version
+gcc (Debian 4.6.3-14+rpi1) 4.6.3
+Copyright (C) 2011 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+pi@raspberrypi ~ $ g++ --version
+g++ (Debian 4.6.3-14+rpi1) 4.6.3
+Copyright (C) 2011 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+```
+Here, it's 4.6.3 so 4.8 needs to be installed and this can be achieved with the following commands:
+```
+sudo apt-get update # update the system's package list
+sudo apt-get install gcc-4.8 g++-4.8
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 20
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.6 20
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
+```
+Now recheck to see which versions of gcc/g++ are installed:
+```
+pi@raspberrypi ~ $ gcc --version
+gcc (Raspbian 4.8.2-21~rpi3rpi1) 4.8.2
+Copyright (C) 2013 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+pi@raspberrypi ~ $ g++ --version
+g++ (Raspbian 4.8.2-21~rpi3rpi1) 4.8.2
+Copyright (C) 2013 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+```
+It should now be possible to install onoff, epoll, or i2c-bus with io.js v3 or Node.js v4.
+
+If ever required, the following commands can be used to switch between the different version gcc/g++.
+```
+sudo update-alternatives --config gcc
+sudo update-alternatives --config g++
+```
