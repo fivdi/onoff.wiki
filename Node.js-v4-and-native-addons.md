@@ -18,9 +18,14 @@ This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 ```
 Here, it's 4.6.3 so 4.8 needs to be installed and this can be achieved with the following commands:
+
+Run these commands first (the second one expects user input):
 ```
 sudo apt-get update # update the system's package list
 sudo apt-get install gcc-4.8 g++-4.8
+```
+Then run these commands:
+```
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 20
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
 sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.6 20
