@@ -1,6 +1,18 @@
 The News & Updates Archive contains information that previously appeared in
 News & Updates section of the onoff README.
 
+### onoff v1.0.0 - No more superuser issues with user pi on Raspbian
+
+User pi on recent versions of Raspbian can access GPIOs without superuser
+privileges and the techniques for avoiding superuser issues previously
+described in section "How to handle superuser issues" no longer need to be
+applied. Section "How to handle superuser issues" has since been removed from
+the documentation.
+
+One of the techniques for avoiding superuser issues on older versions of
+Raspbian was titled "Resolving superuser issues with onoff". This technique
+is no longer supported with onoff v1.0.0 or higher.
+
 ### onoff v0.3.0 - Breaking persistentWatch change
 
 The persistentWatch option that was supported by onoff v0.1.2 through v0.2.3
