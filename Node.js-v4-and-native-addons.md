@@ -1,4 +1,4 @@
-Node.js addons like epoll (which onoff depends on) and i2c-bus are compiled when they are installed. To compile addons for io.js v3 or Node.js v4, gcc/g++ 4.8 or higher are required. Linux images like Raspbian Wheezy 2015-05-05 for the Raspberry Pi or Debian Wheezy 2015-03-01 for the BeageBone Black ship with gcc/g++ 4.6. Before installing addons for io.js v3 or Node.js v4 it's necessary to ensure that gcc/g++ 4.8 or higher are installed.
+Node.js addons like epoll (which onoff depends on), i2c-bus, and pigpio are compiled when they are installed. To compile addons for io.js v3 or Node.js v4, gcc/g++ 4.8 or higher are required. Linux images like Raspbian Wheezy 2015-05-05 for the Raspberry Pi or Debian Wheezy 2015-03-01 for the BeageBone Black ship with gcc/g++ 4.6. Before installing addons for io.js v3 or Node.js v4 it's necessary to ensure that gcc/g++ 4.8 or higher are installed.
 
 On a Raspberry Pi, one easy way to get gcc/g++ 4.9 is to use Raspbian Jessie rather that Raspbian Wheezy. Raspbian Jessie is available for download at [raspberrypi.org](https://www.raspberrypi.org/downloads/raspbian/). Alternatively, optional gcc/g++ compilers are available for Raspbian Wheezy and can be installed as described below.
 
@@ -45,7 +45,7 @@ Copyright (C) 2013 Free Software Foundation, Inc.
 This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 ```
-It should now be possible to install onoff, epoll, or i2c-bus with io.js v3 or Node.js v4.
+It should now be possible to install onoff, epoll, i2c-bus, or pigpio with io.js v3 or Node.js v4.
 
 If ever required, the following commands can be used to switch between the different version gcc/g++.
 ```
