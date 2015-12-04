@@ -58,10 +58,30 @@ npm ERR!     /home/pi/onoff/npm-debug.log
 npm ERR! not ok code 0
 pi@raspberrypi:~/onoff $ 
 ```
-
-To resolve this issue, install Node.js binaries from a reputable source such as the Node.js Foundation or NodeSource.
+### Solution
+To resolve this issue, install Node.js binaries from a source such as the Node.js Foundation or NodeSource.
 
 The latest Node.js ARMv6 binaries for the Raspberry Pi 1 or Zero and ARMv7 binaries for the Raspberry Pi 2 from the Node.js Foundation can be found [here](https://nodejs.org/dist/latest/).
 
 Installation instructions for Node.js ARMv7 binaries for the Raspberry Pi 2 from NodeSource can be found
 [here](https://github.com/nodesource/distributions).
+### Workaround
+Further details as to why this issues occurs can be found [on the Raspberry Pi forum](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=127939). It's possible to workaround the issue by replacing the following snippet of code in `/usr/include/nodejs/deps/v8/include/v8.h`:
+```C
+  enum WriteOptions {
+    NO_OPTIONS = 0,
+    HINT_MANY_WRITES_EXPECTED = 1,
+    NO_NULL_TERMINATION = 2,
+    PRESERVE_ASCII_NULL = 4,
+  };
+```
+with:
+```C
+  enum WriteOptions {
+    NO_OPTIONS = 0,
+    HINT_MANY_WRITES_EXPECTED = 1,
+    NO_NULL_TERMINATION = 2,
+    PRESERVE_ASCII_NULL = 4,
+    REPLACE_INVALID_UTF8 = 8
+  };
+```
