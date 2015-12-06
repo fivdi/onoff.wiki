@@ -1,4 +1,4 @@
-There are issues with the Node.js v0.10.29 binaries that come preinstalled with the [Recommended Debian 2015-03-01 image](http://beagleboard.org/latest-images) for the BeagleBone Black. It's not possible to install Node.js packages that directly or indirectly depend on nan v2.0.0 and higher. Attempting to do so will result in a compile error saying that `‘REPLACE_INVALID_UTF8’ is not a member of ‘v8::String’`. For example, `npm install onoff` will result in the following output:
+There are issues with the version of Node.js v0.10.29 that comes preinstalled with the [Recommended Debian 2015-03-01 image](http://beagleboard.org/latest-images) for the BeagleBone Black. It's not possible to install Node.js native add-ons or packages that depend on native add-ons. Attempting to do so will result in a compile error stating that `‘REPLACE_INVALID_UTF8’ is not a member of ‘v8::String’`. For example, `npm install onoff` will result in the following output:
 ```
 root@beaglebone:~/onoff# npm install onoff
 /
