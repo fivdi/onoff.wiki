@@ -1,4 +1,4 @@
-There are issues with the Node.js v0.10.29 binaries that come preinstalled with Raspbian Jessie 2015-11-21. It's not possible to install Node.js packages that directly or indirectly depend on nan v2.0.0 and higher. Attempting to do so will result in a compile error saying that `‘REPLACE_INVALID_UTF8’ is not a member of ‘v8::String’`. For example, `npm install onoff` will result in the following output:
+There are issues with the version of Node.js v0.10.29 that comes preinstalled with Raspbian Jessie 2015-11-21. It's not possible to install Node.js native add-ons or packages that depend on native add-ons. Attempting to do so will result in a compile error stating that `‘REPLACE_INVALID_UTF8’ is not a member of ‘v8::String’`. For example, `npm install onoff` will result in the following output:
 
 ```
 pi@raspberrypi:~/onoff $ node -v
@@ -61,7 +61,7 @@ pi@raspberrypi:~/onoff $
 ### Solution
 To resolve this issue, install Node.js binaries from a source such as the Node.js Foundation or NodeSource.
 
-The latest Node.js ARMv6 binaries for the Raspberry Pi 1 or Zero and ARMv7 binaries for the Raspberry Pi 2 from the Node.js Foundation can be found [here](https://nodejs.org/dist/latest/). Additional ARMv6 and ARMv7 binaries for Node.js v4.0.0 or higher can be found in the correspondingly named directory [here](https://nodejs.org/dist/).
+The latest Node.js ARMv6 binaries for the Raspberry Pi Zero or 1 and ARMv7 binaries for the Raspberry Pi 2 from the Node.js Foundation can be found [here](https://nodejs.org/dist/latest/). Additional ARMv6 and ARMv7 binaries for Node.js v4.0.0 or higher can be found in the correspondingly named directory [here](https://nodejs.org/dist/).
 
 Installation instructions for Node.js ARMv7 binaries for the Raspberry Pi 2 from NodeSource can be found
 [here](https://github.com/nodesource/distributions).
