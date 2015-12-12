@@ -53,7 +53,7 @@ root@beaglebone:~/onoff#
 ```
 Three solutions to this problem are described here.
 ###Solution 1
-Use a more recent version of Debian, for example, [Debian 8.2 2015-11-12](http://beagleboard.org/latest-images). This comes with Node.js v0.10.38 preinstalled where the issue has been fixed.
+Use a more recent version of Debian, for example, [Debian 8.2 2015-11-12](http://beagleboard.org/latest-images). This comes with Node.js v0.10.38 preinstalled which has the fixes required to resolve the issue. It should then be possible to perform the install.
 
 ###Solution 2
 If you're using Debian 2015-03-01, execute the following command as root to install the newest versions of all installed packages:
@@ -61,7 +61,7 @@ If you're using Debian 2015-03-01, execute the following command as root to inst
 apt-get update
 apt-get upgrade
 ```
-Among other things, this will install Node.js v.0.10.38 with the required fixes and its should then be possible to perform the install.
+Among other things, this will install Node.js v.0.10.38 with the required fixes and it should then be possible to perform the install.
 ###Solution 2
 The issue can be also be resolved by using the Node.js binaries provided by [NodeSource](https://github.com/nodesource/distributions). For example, the latest version of Node.js v0.10, which is currently v0.10.40, can be installed with:
 ```
