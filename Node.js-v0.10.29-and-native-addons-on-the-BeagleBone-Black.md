@@ -62,7 +62,7 @@ apt-get update
 apt-get upgrade
 ```
 Among other things, this will install Node.js v.0.10.38 with the required fixes and it should then be possible to perform the install.
-###Solution 2
+###Solution 3
 The issue can be also be resolved by using the Node.js binaries provided by [NodeSource](https://github.com/nodesource/distributions). For example, the latest version of Node.js v0.10, which is currently v0.10.40, can be installed with:
 ```
 # Using Debian, as root
