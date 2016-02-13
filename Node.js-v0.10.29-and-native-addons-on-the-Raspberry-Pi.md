@@ -1,4 +1,4 @@
-There are issues with the version of Node.js v0.10.29 that comes preinstalled with Raspbian Jessie 2015-11-21. It's not possible to install Node.js native add-ons or packages that depend on native add-ons. Attempting to do so will result in a compile error stating that `‘REPLACE_INVALID_UTF8’ is not a member of ‘v8::String’`. For example, `npm install onoff` will result in the following output:
+There are issues with the version of Node.js v0.10.29 that comes preinstalled with Raspbian Jessie 2015-11-21 or newer. It's not possible to install Node.js native add-ons or packages that depend on native add-ons. Attempting to do so will result in a compile error stating that `‘REPLACE_INVALID_UTF8’ is not a member of ‘v8::String’`. For example, `npm install onoff` will result in the following output:
 
 ```
 pi@raspberrypi:~/onoff $ node -v
