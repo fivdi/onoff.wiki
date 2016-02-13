@@ -58,6 +58,8 @@ npm ERR!     /home/pi/onoff/npm-debug.log
 npm ERR! not ok code 0
 pi@raspberrypi:~/onoff $ 
 ```
+### Additional Information
+Further details as to why this issues occurs can be found [on the Raspberry Pi forum](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=127939).
 ### Solution
 To resolve this issue, install Node.js binaries from a source such as the Node.js Foundation or NodeSource.
 
@@ -66,7 +68,7 @@ The latest Node.js ARMv6 binaries for the Raspberry Pi Zero or 1 and ARMv7 binar
 Installation instructions for Node.js ARMv7 binaries for the Raspberry Pi 2 from NodeSource can be found
 [here](https://github.com/nodesource/distributions).
 ### Workaround
-Further details as to why this issues occurs can be found [on the Raspberry Pi forum](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=127939). There is a [Debian Unstable](https://sources.debian.net/src/libv8-3.14/3.14.5.8-10/debian/patches/nodejsREPLACE_INVALID_UTF8.patch/) patch that [is disputed](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=797545) for fixing the issue. This patch can be manully applied by replacing the following snippet of code in `/usr/include/nodejs/deps/v8/include/v8.h`:
+There is a [Debian Unstable](https://sources.debian.net/src/libv8-3.14/3.14.5.8-10/debian/patches/nodejsREPLACE_INVALID_UTF8.patch/) patch that [is disputed](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=797545) for fixing the issue. This patch can be manully applied by replacing the following snippet of code in `/usr/include/nodejs/deps/v8/include/v8.h`:
 ```C
   enum WriteOptions {
     NO_OPTIONS = 0,
