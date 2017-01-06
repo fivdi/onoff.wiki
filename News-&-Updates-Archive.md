@@ -27,3 +27,13 @@ If you were explicitly setting persistentWatch to false, or letting it default
 to false, you'll need to re-work your code. If one-shot watchers are needed,
 the effect can be achieved by calling unwatch or unwatchAll in the watcher
 callback the first time it's called.
+
+### Newsflash - November 2nd 2015
+
+The mechanisms that enable user pi on Raspbian to access GPIOs without
+superuser privileges function correctly in the 2015-05-05 release of Raspbian
+Wheezy. However, if Raspbian Wheezy is upgraded with `sudo apt-get update` and
+`sudo apt-get upgrade`, these mechanisms will break. This is a known
+[Raspbian Wheezy issue](https://github.com/raspberrypi/linux/issues/1117). The
+issue also describes how to work around the problem. Note that this is only an
+issue on Raspbian Wheezy. On Raspbian Jessie the mechanisms function correctly.
