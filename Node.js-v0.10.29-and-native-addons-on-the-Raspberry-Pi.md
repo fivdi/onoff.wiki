@@ -63,9 +63,9 @@ Further details as to why this issues occurs can be found [on the Raspberry Pi f
 ### Solution
 To resolve this issue, install Node.js binaries from a source such as the Node.js Foundation or NodeSource.
 
-The latest Node.js ARMv6 binaries for the Raspberry Pi Zero or 1 and ARMv7 binaries for the Raspberry Pi 2 from the Node.js Foundation can be found [here](https://nodejs.org/dist/latest/). Additional ARMv6 and ARMv7 binaries for Node.js v4.0.0 or higher can be found in the correspondingly named directory [here](https://nodejs.org/dist/).
+The latest Node.js ARMv6 binaries for the Raspberry Pi Zero or 1 and ARMv7 binaries for the Raspberry Pi 2 or 3 from the Node.js Foundation can be found [here](https://nodejs.org/dist/latest/). Additional ARMv6 and ARMv7 binaries for Node.js v4.0.0 or higher can be found in the correspondingly named directory [here](https://nodejs.org/dist/).
 
-Installation instructions for Node.js ARMv7 binaries for the Raspberry Pi 2 from NodeSource can be found
+Installation instructions for Node.js ARMv7 binaries for the Raspberry Pi 2 or 3 from NodeSource can be found
 [here](https://github.com/nodesource/distributions).
 ### Workaround
 There is a [Debian Unstable](https://sources.debian.net/src/libv8-3.14/3.14.5.8-10/debian/patches/nodejsREPLACE_INVALID_UTF8.patch/) patch that [is disputed](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=797545) for fixing the issue. This patch can be manully applied by replacing the following snippet of code in `/usr/include/nodejs/deps/v8/include/v8.h`:
