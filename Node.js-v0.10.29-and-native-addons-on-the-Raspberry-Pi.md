@@ -87,3 +87,4 @@ with:
     REPLACE_INVALID_UTF8 = 0
   };
 ```
+Note that `/usr/include/nodejs/deps/v8/include/v8.h` will not exits if npm hasn't been installed.
