@@ -2,7 +2,7 @@ Node.js addons like epoll (which onoff depends on), i2c-bus, and pigpio are comp
 
 On a Raspberry Pi, one easy way to get gcc/g++ 4.9 is to use Raspbian Jessie rather that Raspbian Wheezy. Raspbian Jessie is available for download at [raspberrypi.org](https://www.raspberrypi.org/downloads/raspbian/). Alternatively, optional gcc/g++ compilers are available for Raspbian Wheezy and can be installed as described below.
 
-###Installing gcc/g++ 4.8 on Raspbian Wheezy for the Raspberry Pi
+### Installing gcc/g++ 4.8 on Raspbian Wheezy for the Raspberry Pi
 First, check to see which versions of gcc/g++ are installed:
 ```
 pi@raspberrypi ~ $ gcc --version
