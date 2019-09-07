@@ -1,6 +1,16 @@
 The News & Updates Archive contains information that previously appeared in
 News & Updates section of the onoff README.
 
+### March 2019: onoff v4.1.0
+
+onoff v4.1.0 adds type definitions for TypeScript.
+
+### February 2019: onoff v4.0.0
+
+onoff v4.0.0 adds support for Promises to the asynchronous read and write
+methods. This is a breaking change as the asynchronous read and write methods
+can now return Promises in scenarios where undefined was previously returned.
+
 ### July 2018: onoff v3.2.0
 
 onoff v3.2.0 adds an new boolean option called reconfigureDirection to the
