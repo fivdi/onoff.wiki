@@ -57,10 +57,12 @@ dtc -@ -I dts -O dtb -o mygpio-overlay.dtb mygpio-overlay.dts
 ```
 
 The device tree blob `mygpio-overlay.dtb` produced by the compiler is the
-binary and should be copied to directory `/boot/overlays`.
+binary and should be copied to directory `/boot/overlays`, or for raspberry pi 5 `/boot/firmware/overlays`
 
 The last piece of the puzzle is adding the following line at the end of
 `/boot/config.txt` so that the overlay gets loaded at boot time:
+or for raspberry pi 5
+`/boot/firmware/config.txt`
 
 ```
 device_tree_overlay=overlays/mygpio-overlay.dtb
